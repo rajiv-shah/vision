@@ -1,0 +1,22 @@
+{
+  "name": "iPad Vision & Saccade Trainer",
+  "short_name": "VisionTrainer",
+  "description": "Combine saccade drills with classic ocular-motor exercises to improve visual tracking, speed, and cognitive agility.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080c14",
+  "theme_color": "#080c14",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='192' height='192' viewBox='0 0 192 192'><rect width='192' height='192' fill='%23080c14' rx='40'/><circle cx='96' cy='96' r='50' fill='none' stroke='%2300f2fe' stroke-width='6'/><circle cx='96' cy='96' r='30' fill='none' stroke='%238a2be2' stroke-width='4'/><circle cx='96' cy='96' r='10' fill='%23ff007f'/><line x1='16' y1='96' x2='176' y2='96' stroke='%2339ff14' stroke-width='2' stroke-dasharray='5,5'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 512 512'><rect width='512' height='512' fill='%23080c14' rx='100'/><circle cx='256' cy='256' r='140' fill='none' stroke='%2300f2fe' stroke-width='16'/><circle cx='256' cy='256' r='80' fill='none' stroke='%238a2be2' stroke-width='10'/><circle cx='256' cy='256' r='25' fill='%23ff007f'/><line x1='40' y1='256' x2='472' y2='256' stroke='%2339ff14' stroke-width='4' stroke-dasharray='10,10'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
